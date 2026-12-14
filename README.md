@@ -7,6 +7,7 @@ The python implementation of algorithm proposed by Z. Wang, "A New Approach for 
 ## Badges
 
 ![PyPI - Downloads](https://img.shields.io/pypi/dm/sdd-segmentation)
+[![DOI](https://zenodo.org/badge/github/898557133.svg)](https://doi.org/10.5281/zenodo.25203179)
 
 ## Installation
 
